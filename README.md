@@ -84,6 +84,7 @@ I am using this repository to practice Data Structures & Algorithms, improve pro
 - [824. number of lines to write string](./824-number-of-lines-to-write-string/) - java
 - [4264. first matching character from both ends](./4264-first-matching-character-from-both-ends/) - java
 - [605. can place flowers](./605-can-place-flowers/) - java
+- [345. reverse vowels of a string](./345-reverse-vowels-of-a-string/) - java
 
 
 
