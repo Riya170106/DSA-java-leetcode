@@ -86,6 +86,7 @@ I am using this repository to practice Data Structures & Algorithms, improve pro
 - [605. can place flowers](./605-can-place-flowers/) - java
 - [345. reverse vowels of a string](./345-reverse-vowels-of-a-string/) - java
 - [1894. merge strings alternately](./1894-merge-strings-alternately/) - java
+- [238. product of array except self](./238-product-of-array-except-self/) - java
 
 
 
